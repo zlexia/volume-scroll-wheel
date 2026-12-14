@@ -1,13 +1,13 @@
 {
-	"geode": "5.0.0-beta.1",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"mac": "2.2081"
+		"win": "2.2091",
+		"mac": "2.2091"
 	},
 	"version": "1.3.0",
-	"id": "hjfod.quick-volume-controls",
+	"id": "zlexia.quick-volume-controls",
 	"name": "Quick Volume Controls",
-	"developer": "HJfod",
+	"developers": "HJfod, zlexia",
 	"description": "Adjust volume via Alt + Scroll Wheel!",
 	"incompatibilities": {
 		"tpdea.volume_scroll": "1.0.0"
