@@ -7,7 +7,7 @@
 	"version": "1.3.0",
 	"id": "zlexia.quick-volume-controls",
 	"name": "Quick Volume Controls",
-	"developers": "HJfod, zlexia",
+	"developer": "zlexia",
 	"description": "Adjust volume via Alt + Scroll Wheel!",
 	"incompatibilities": {
 		"tpdea.volume_scroll": "1.0.0"
